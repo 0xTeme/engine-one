@@ -57,8 +57,8 @@ int main() {
     float blue = (sin(time * 0.7f) + 1.0f) / 2.0f;
 
     // clear color buffer
-    glClear(GL_COLOR_BUFFER_BIT);
     glClearColor(red, green, blue, 1.0f); // use oscillaing colors
+    glClear(GL_COLOR_BUFFER_BIT);
 
     // swap buffers and poll events
     glfwSwapBuffers(window);
