@@ -21,7 +21,7 @@ fi
 pushd $BUILD_DIR
 
 # Install Conan dependencies
-conan install .. --output-folder=. --build=missing --settings=build_type=$BUILD_TYPE
+conan install .. --output-folder=. --build=missing --settings=build_type=$BUILD_TYPE -c tools.system.package_manager:mode=install
 
 # Run CMake to generate the build system in the current directory (build/)
 cmake .. -DCMAKE_BUILD_TYPE=$BUILD_TYPE -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1
