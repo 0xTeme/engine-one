@@ -2,7 +2,7 @@
 
 A modern 3D rendering engine built with C++ and OpenGL.
 
-<video src="docs/demo.mp4" autoplay loop muted playsinline></video>
+![Engine Demo](docs/demo.gif)
 
 ## Features
 
